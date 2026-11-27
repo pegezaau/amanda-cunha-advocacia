@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amanda Cunha | Advocacia Previdenciária em Guararema/SP</title>
+<meta name="description" content="Advocacia previdenciária em Guararema/SP com atendimento pessoal da Dra. Amanda Cunha: aposentadorias, BPC/LOAS, pensão por morte, salário-maternidade e planejamento previdenciário.">
+<meta property="og:title" content="Amanda Cunha | Advocacia Previdenciária em Guararema/SP">
+<meta property="og:description" content="Seu benefício do INSS com clareza e acolhimento. Atendimento pessoal, avaliações 5,0 no Google.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="foto-amanda.jpg">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --vinho-deep:#2B0A13;
+  --vinho:#5E1A2A;
+  --vinho-2:#471322;
+  --azul:#22385C;
+  --ambar:#C08A3E;
+  --ambar-soft:#DDBB8A;
+  --creme:#F8F3EC;
+  --creme-2:#F1E7D8;
+  --tinta:#2C2226;
+  --suave:#6E5B60;
+  --linha:rgba(94,26,42,.16);
+  --serif:"Bodoni Moda",Georgia,serif;
+  --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--tinta);background:var(--creme);line-height:1.6;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.14;color:var(--vinho-deep)}
+h2{font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:14px}
+h2 em,h1 em{font-style:italic;color:var(--ambar)}
+section{padding:92px 0}
+.eyebrow{font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:var(--ambar);margin-bottom:18px}
+.lead{color:var(--suave);max-width:640px}
+.hero-grid>*,.dor-grid>*,.sobre-grid>*,.contato-grid>*,.cards>*,.dif-grid>*,.steps>*{min-width:0}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.vis{opacity:1;transform:none}
+
+/* Header */
+header{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(248,243,236,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+.header-in{display:flex;align-items:center;gap:18px;height:74px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mono{width:44px;height:44px;flex:none;border:1.5px solid var(--vinho);border-radius:24px 24px 6px 6px;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.05rem;color:var(--vinho);background:#fff}
+.brand b{font-family:var(--serif);font-weight:600;font-size:1.12rem;color:var(--vinho-deep);display:block;line-height:1.1}
+.brand span{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--suave)}
+nav{margin-left:auto}
+nav ul{display:flex;gap:30px;list-style:none}
+nav a{text-decoration:none;font-size:.95rem;font-weight:500;color:var(--tinta)}
+nav a:hover{color:var(--vinho)}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--vinho);color:#fff;text-decoration:none;font-weight:700;font-size:.95rem;padding:13px 24px;border-radius:999px;border:1px solid var(--vinho);transition:.25s;cursor:pointer}
+.btn:hover{background:var(--vinho-2)}
+.btn svg{width:19px;height:19px;fill:#fff;flex:none}
+.btn-head{margin-left:26px;padding:11px 20px}
+.burger{display:none;margin-left:auto;background:none;border:0;cursor:pointer;padding:8px}
+.burger svg{width:28px;height:28px;stroke:var(--vinho-deep)}
+
+/* Hero */
+.hero{background:var(--vinho-deep);color:var(--creme);padding:158px 0 96px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-140px;top:-160px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(192,138,62,.22),transparent 65%)}
+.hero::after{content:"";position:absolute;left:-180px;bottom:-260px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(34,56,92,.5),transparent 65%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;position:relative;z-index:2}
+.hero .eyebrow{color:var(--ambar-soft)}
+.hero h1{color:var(--creme);font-size:clamp(2.4rem,5.2vw,3.9rem);margin-bottom:20px}
+.hero .sub{font-weight:700;font-size:1.14rem;color:#fff;margin-bottom:12px}
+.hero p{color:rgba(248,243,236,.82);max-width:520px;margin-bottom:30px}
+.hero .btn{background:var(--ambar);border-color:var(--ambar);color:var(--vinho-deep)}
+.hero .btn svg{fill:var(--vinho-deep)}
+.hero .btn:hover{background:var(--ambar-soft)}
+.micro{font-size:.86rem;color:rgba(248,243,236,.65);margin-top:14px}
+.seals{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+.seal{border:1px solid rgba(221,187,138,.45);color:var(--ambar-soft);border-radius:999px;padding:8px 16px;font-size:.84rem;font-weight:500}
+.hero-art{position:relative;display:flex;justify-content:center}
+.arch-panel{width:min(400px,100%);aspect-ratio:4/5;border:1.5px solid rgba(221,187,138,.55);border-radius:999px 999px 18px 18px;position:relative;background:linear-gradient(160deg,rgba(94,26,42,.65),rgba(43,10,19,.2) 60%);display:flex;align-items:center;justify-content:center}
+.arch-panel::before{content:"";position:absolute;inset:16px;border:1px solid rgba(221,187,138,.3);border-radius:999px 999px 12px 12px}
+.arch-panel svg{width:150px;height:150px;stroke:var(--ambar-soft);opacity:.9}
+.hero-card{position:absolute;background:var(--creme);color:var(--vinho-deep);border-radius:14px;padding:13px 18px;box-shadow:0 18px 40px rgba(0,0,0,.35);font-size:.86rem}
+.hero-card b{font-family:var(--serif);font-size:1.02rem;display:block}
+.hero-card.hc1{left:-8px;bottom:52px}
+.hero-card.hc2{right:-6px;top:44px;color:var(--azul)}
+
+/* Dor */
+.dor{background:var(--creme)}
+.dor-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.dor blockquote{font-family:var(--serif);font-size:1.35rem;font-style:italic;color:var(--vinho);border-left:3px solid var(--ambar);padding-left:22px;line-height:1.45}
+.dor p{color:var(--suave);margin-bottom:16px}
+
+/* Areas */
+.areas{background:#fff;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.card{border:1px solid var(--linha);border-radius:18px;padding:30px 26px;background:var(--creme);transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(43,10,19,.10);border-color:rgba(192,138,62,.5)}
+.card .num{font-family:var(--serif);font-style:italic;color:var(--ambar);font-size:1rem}
+.card svg{width:40px;height:40px;stroke:var(--vinho);margin:12px 0 16px}
+.card h3{font-size:1.28rem;margin-bottom:9px}
+.card p{font-size:.95rem;color:var(--suave)}
+.areas .note{margin-top:30px;background:var(--creme-2);border:1px solid var(--linha);border-radius:14px;padding:20px 24px;color:var(--vinho-deep);font-size:.98rem}
+.areas .note b{color:var(--vinho)}
+
+/* Sobre */
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.sobre-photo{position:relative;max-width:420px}
+.sobre-photo .frame{border-radius:999px 999px 18px 18px;overflow:hidden;border:1.5px solid rgba(192,138,62,.6);aspect-ratio:4/5;background:var(--vinho)}
+.sobre-photo img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.sobre-photo::after{content:"";position:absolute;inset:14px;border:1px solid rgba(221,187,138,.5);border-radius:999px 999px 12px 12px;pointer-events:none}
+.float-card{position:absolute;background:#fff;border-radius:14px;box-shadow:0 16px 36px rgba(43,10,19,.16);padding:13px 18px;font-size:.85rem;color:var(--suave);z-index:3}
+.float-card b{font-family:var(--serif);color:var(--vinho-deep);font-size:1rem;display:block}
+.float-card.fc1{right:-24px;top:56px}
+.float-card.fc2{left:-24px;bottom:64px}
+.ficha{margin-top:30px;border:1px solid var(--linha);border-radius:16px;overflow:hidden}
+.ficha div{display:flex;gap:8px 16px;flex-wrap:wrap;padding:13px 20px;background:#fff;border-bottom:1px solid var(--linha);font-size:.96rem}
+.ficha dd{overflow-wrap:break-word;min-width:0}
+.ficha div:last-child{border-bottom:0}
+.ficha dt{font-weight:700;color:var(--vinho);min-width:118px}
+.ficha dd{color:var(--tinta)}
+.ficha a{color:var(--vinho);font-weight:600;text-decoration:none}
+.sobre p{color:var(--suave);margin-bottom:15px}
+
+/* Diferenciais */
+.dif{background:var(--azul);color:var(--creme)}
+.dif h2{color:#fff}
+.dif .lead{color:rgba(248,243,236,.78)}
+.dif-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px}
+.dif-item{border:1px solid rgba(221,187,138,.35);border-radius:16px;padding:26px 22px;background:rgba(255,255,255,.04)}
+.dif-item svg{width:36px;height:36px;stroke:var(--ambar-soft);margin-bottom:14px}
+.dif-item h3{color:#fff;font-size:1.14rem;margin-bottom:8px}
+.dif-item p{font-size:.92rem;color:rgba(248,243,236,.75)}
+
+/* Atendimento */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.step{padding:28px 26px;border-radius:18px;background:#fff;border:1px solid var(--linha)}
+.step .n{font-family:var(--serif);font-style:italic;font-size:2rem;color:var(--ambar);line-height:1}
+.step h3{font-size:1.2rem;margin:12px 0 8px}
+.step p{font-size:.95rem;color:var(--suave)}
+
+/* Contato */
+.contato{background:var(--vinho-deep);color:var(--creme)}
+.contato h2{color:#fff}
+.contato .lead{color:rgba(248,243,236,.78)}
+.contato-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;margin-top:44px}
+.chan{display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-bottom:1px solid rgba(221,187,138,.25)}
+.chan svg{width:26px;height:26px;stroke:var(--ambar-soft);flex:none;margin-top:3px}
+.chan b{display:block;font-family:var(--serif);font-size:1.06rem;color:#fff}
+.chan a,.chan span{color:rgba(248,243,236,.82);text-decoration:none;font-size:.97rem}
+form{background:var(--creme);border-radius:20px;padding:32px;color:var(--tinta)}
+form h3{font-size:1.35rem;margin-bottom:6px}
+form .fp{font-size:.92rem;color:var(--suave);margin-bottom:20px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:.86rem;font-weight:700;color:var(--vinho);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;border:1px solid var(--linha);border-radius:10px;padding:12px 14px;font-family:var(--sans);font-size:.97rem;background:#fff;color:var(--tinta)}
+.field textarea{resize:vertical;min-height:92px}
+form .btn{width:100%;justify-content:center;border:0;font-size:1rem;padding:15px}
+
+/* Rodape */
+footer{background:#1D060D;color:rgba(248,243,236,.7);padding:44px 0 30px;font-size:.9rem}
+.foot-in{display:flex;flex-wrap:wrap;gap:14px 40px;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(221,187,138,.2);padding-bottom:24px;margin-bottom:20px}
+footer .brand b{color:#fff}
+footer .brand span{color:rgba(248,243,236,.55)}
+footer a{text-decoration:none}
+footer a:hover{color:var(--ambar-soft)}
+
+/* Flutuante */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:70;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+
+@media (max-width:960px){
+  .hero-grid,.dor-grid,.sobre-grid,.contato-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr 1fr}
+  .dif-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr}
+  .hero{padding-top:128px}
+  .hero-art{margin-top:10px}
+  .sobre-photo{margin:0 auto}
+}
+@media (max-width:720px){
+  nav{position:fixed;inset:74px 0 auto 0;background:var(--creme);border-bottom:1px solid var(--linha);padding:10px 24px 18px;display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:6px}
+  nav a{display:block;padding:9px 0}
+  .btn-head{display:none}
+  .burger{display:block}
+  .cards{grid-template-columns:1fr}
+  section{padding:64px 0}
+  .float-card.fc1{right:0}
+  .float-card.fc2{left:0}
+  form{padding:24px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#inicio" aria-label="Amanda Cunha Advocacia Previdenciária">
+      <span class="mono">AC</span>
+      <span><b>Amanda Cunha</b><span>Advocacia Previdenciária</span></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav id="nav">
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#areas">Áreas</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#atendimento">Atendimento</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-head" href="https://wa.me/5511985814489" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 11.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.889 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.892a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      WhatsApp
+    </a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <p class="eyebrow">Advocacia Previdenciária · Guararema/SP</p>
+      <h1>Seu benefício do INSS com <em>clareza</em> e acolhimento</h1>
+      <p class="sub">Atendimento pessoal da Dra. Amanda Cunha, do primeiro contato à conclusão do seu caso.</p>
+      <p>Aposentadorias, benefícios e planejamento previdenciário conduzidos com explicações simples, acompanhamento próximo e o cuidado que a sua história merece.</p>
+      <a class="btn" href="https://wa.me/5511985814489" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 11.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.889 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.892a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Falar no WhatsApp
+      </a>
+      <p class="micro">Atendimento sigiloso e sem compromisso. Você conta o seu caso e recebe a primeira orientação.</p>
+      <div class="seals">
+        <span class="seal">Atendimento pessoal</span>
+        <span class="seal">Avaliações 5,0 no Google</span>
+        <span class="seal">Guararema/SP</span>
+      </div>
+    </div>
+    <div class="hero-art reveal" aria-hidden="true">
+      <div class="arch-panel">
+        <svg viewBox="0 0 64 64" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M32 8v6M20 14h24M32 14v22M14 36l6-12 6 12a7.5 7.5 0 0 1-12 0zM38 36l6-12 6 12a7.5 7.5 0 0 1-12 0zM24 50h16M32 36v14M22 56h20"/>
+          <circle cx="32" cy="6" r="2.4"/>
+        </svg>
+      </div>
+      <div class="hero-card hc1"><b>5,0 no Google</b>29 avaliações de clientes</div>
+      <div class="hero-card hc2"><b>Direito Previdenciário</b>INSS e planejamento</div>
+    </div>
+  </div>
+</section>
+
+<!-- DOR -->
+<section class="dor">
+  <div class="wrap dor-grid">
+    <div class="reveal">
+      <p class="eyebrow">Você não está sozinho</p>
+      <h2>Quando o INSS diz não, a história <em>não termina</em> aí</h2>
+      <blockquote>Por trás de cada pedido existe uma pessoa, uma família e anos de trabalho que merecem ser respeitados.</blockquote>
+    </div>
+    <div class="reveal">
+      <p>Benefício negado, demora sem resposta, valor menor do que o esperado. Quem depende do INSS costuma enfrentar tudo isso sem saber por onde começar, e é justamente nesse momento que uma orientação cuidadosa faz diferença.</p>
+      <p>Cada caso é analisado com calma: seus documentos, seu tempo de contribuição e as possibilidades reais do seu pedido. Você entende cada etapa, sem termos complicados e sem promessas vazias.</p>
+      <p>Se você tem dúvidas sobre aposentadoria ou sobre algum benefício, o primeiro passo é uma conversa. Chame no WhatsApp e conte o que está acontecendo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- AREAS -->
+<section class="areas" id="areas">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Áreas de atuação</p>
+      <h2>Como posso <em>ajudar</em> você</h2>
+      <p class="lead">Atuação dedicada ao Direito Previdenciário, com atendimento pessoal em Guararema/SP e acompanhamento em todas as fases do pedido.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <span class="num">01</span>
+        <svg viewBox="0 0 48 48" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="17"/><path d="M24 14v10l7 5"/></svg>
+        <h3>Aposentadorias</h3>
+        <p>Análise do seu tempo de contribuição e das regras de transição para indicar o melhor momento e a melhor regra para o seu pedido de aposentadoria.</p>
+      </article>
+      <article class="card reveal">
+        <span class="num">02</span>
+        <svg viewBox="0 0 48 48" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 41s-13-8.2-13-19a7.4 7.4 0 0 1 13-5.2A7.4 7.4 0 0 1 37 22c0 10.8-13 19-13 19z"/></svg>
+        <h3>BPC/LOAS</h3>
+        <p>Orientação para idosos e pessoas com deficiência em situação de vulnerabilidade que precisam do benefício assistencial de um salário mínimo.</p>
+      </article>
+      <article class="card reveal">
+        <span class="num">03</span>
+        <svg viewBox="0 0 48 48" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 38V20l14-11 14 11v18"/><path d="M19 38V27h10v11"/></svg>
+        <h3>Pensão por morte</h3>
+        <p>Apoio à família no pedido da pensão, com cuidado na documentação, nos prazos e na comprovação do vínculo com o segurado.</p>
+      </article>
+      <article class="card reveal">
+        <span class="num">04</span>
+        <svg viewBox="0 0 48 48" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="15" r="6"/><path d="M10 40c1.8-8 7.2-12 14-12s12.2 4 14 12"/></svg>
+        <h3>Salário-maternidade</h3>
+        <p>Verificação do direito e condução do pedido para seguradas empregadas, autônomas, rurais e desempregadas dentro do período de graça.</p>
+      </article>
+      <article class="card reveal">
+        <span class="num">05</span>
+        <svg viewBox="0 0 48 48" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="17"/><path d="M31 17l-4.2 9.8L17 31l4.2-9.8z"/><circle cx="24" cy="24" r="1.6"/></svg>
+        <h3>Planejamento previdenciário</h3>
+        <p>Estudo completo das suas contribuições para desenhar, com antecedência, o caminho mais vantajoso até a sua aposentadoria.</p>
+      </article>
+    </div>
+    <div class="note reveal"><b>Benefícios por incapacidade:</b> também atendo pedidos de auxílio-doença e aposentadoria por invalidez. Se o seu benefício foi negado, cortado ou está demorando, fale comigo pelo WhatsApp para entender os próximos passos.</div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="sobre-photo reveal">
+      <div class="frame"><img src="foto-amanda.jpg" alt="Retrato profissional da Dra. Amanda Cunha" loading="lazy"></div>
+      <div class="float-card fc1"><b>5,0 no Google</b>Avaliações de clientes</div>
+      <div class="float-card fc2"><b>Guararema/SP</b>Atendimento pessoal</div>
+    </div>
+    <div class="reveal">
+      <p class="eyebrow">Sobre</p>
+      <h2>Prazer, eu sou a <em>Amanda</em></h2>
+      <p>Sou advogada previdenciarista em Guararema/SP e acredito que o meu propósito vai além do Direito: por trás de cada processo existe uma pessoa, uma família e uma história de trabalho que merece ser ouvida com atenção.</p>
+      <p>Por isso, atendo pessoalmente cada cliente, explico cada etapa com clareza e acompanho o caso de perto, do primeiro contato à conclusão. Sem robôs, sem intermediários: você fala diretamente comigo.</p>
+      <p>Meus clientes reconhecem esse cuidado: são 29 avaliações no Google com nota máxima, 5,0.</p>
+      <dl class="ficha">
+        <div><dt>Nome</dt><dd>Dra. Amanda Cunha</dd></div>
+        <div><dt>Área</dt><dd>Direito Previdenciário</dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5511985814489" target="_blank" rel="noopener">(11) 98581-4489</a></dd></div>
+        <div><dt>Endereço</dt><dd>R. Dr. Falcão, 559, Sala 103, Guararema/SP</dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/amandaecunha.prev" target="_blank" rel="noopener">@amandaecunha.prev</a></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section class="dif">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Diferenciais</p>
+      <h2>Um atendimento feito para <em>você</em></h2>
+      <p class="lead">Previdenciário é sobre pessoas. É assim que cada caso é tratado por aqui.</p>
+    </div>
+    <div class="dif-grid">
+      <div class="dif-item reveal">
+        <svg viewBox="0 0 48 48" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="16" r="7"/><path d="M8 41c2-9.4 8.2-14 16-14s14 4.6 16 14"/></svg>
+        <h3>Atendimento pessoal</h3>
+        <p>Você fala diretamente com a Dra. Amanda em todas as etapas, sem robôs e sem intermediários.</p>
+      </div>
+      <div class="dif-item reveal">
+        <svg viewBox="0 0 48 48" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 7l5 10.4 11.5 1.5-8.4 8 2.1 11.4L24 32.8l-10.2 5.5 2.1-11.4-8.4-8L19 17.4z"/></svg>
+        <h3>Avaliações 5,0 no Google</h3>
+        <p>29 avaliações de clientes com nota máxima, reflexo de um atendimento próximo e cuidadoso.</p>
+      </div>
+      <div class="dif-item reveal">
+        <svg viewBox="0 0 48 48" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12h32M8 24h32M8 36h20"/></svg>
+        <h3>Clareza na orientação</h3>
+        <p>Cada etapa do seu caso explicada em linguagem simples, para você decidir com segurança.</p>
+      </div>
+      <div class="dif-item reveal">
+        <svg viewBox="0 0 48 48" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6l14 5v11c0 9.4-6 16.4-14 20C16 38.4 10 31.4 10 22V11z"/><path d="M17 24l5 5 9-10"/></svg>
+        <h3>Sigilo profissional</h3>
+        <p>Suas informações e documentos tratados com total confidencialidade, como manda a ética da advocacia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ATENDIMENTO -->
+<section id="atendimento">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Atendimento</p>
+      <h2>Começar é <em>simples</em></h2>
+      <p class="lead">Em três passos, você sai da dúvida para um plano claro sobre o seu caso.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <span class="n">1</span>
+        <h3>Você chama no WhatsApp</h3>
+        <p>Conte o que está acontecendo com o seu benefício ou com a sua aposentadoria. A primeira conversa é sem compromisso.</p>
+      </div>
+      <div class="step reveal">
+        <span class="n">2</span>
+        <h3>Análise do seu caso</h3>
+        <p>Seus documentos e seu histórico de contribuições são analisados com calma para identificar os caminhos possíveis.</p>
+      </div>
+      <div class="step reveal">
+        <span class="n">3</span>
+        <h3>Estratégia definida com você</h3>
+        <p>Você recebe a orientação completa, com prazos e próximos passos claros, e decide com segurança como seguir.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contato" id="contato">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Contato</p>
+      <h2>Vamos conversar sobre o <em>seu caso</em>?</h2>
+      <p class="lead">Escolha o canal que preferir ou preencha o formulário: a sua mensagem chega organizada no meu WhatsApp.</p>
+    </div>
+    <div class="contato-grid">
+      <div class="reveal">
+        <div class="chan">
+          <svg viewBox="0 0 48 48" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 38V16a14 14 0 0 1 28 0v22"/><path d="M10 38h28M24 38v-9"/></svg>
+          <div><b>WhatsApp</b><a href="https://wa.me/5511985814489" target="_blank" rel="noopener">(11) 98581-4489</a></div>
+        </div>
+        <div class="chan">
+          <svg viewBox="0 0 48 48" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="30" height="30" rx="9"/><circle cx="24" cy="24" r="6.5"/><circle cx="33.5" cy="14.5" r="1.4" fill="currentColor"/></svg>
+          <div><b>Instagram</b><a href="https://www.instagram.com/amandaecunha.prev" target="_blank" rel="noopener">@amandaecunha.prev</a></div>
+        </div>
+        <div class="chan">
+          <svg viewBox="0 0 48 48" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 42s-13-11.6-13-22a13 13 0 0 1 26 0c0 10.4-13 22-13 22z"/><circle cx="24" cy="20" r="4.6"/></svg>
+          <div><b>Endereço</b><span>R. Dr. Falcão, 559, Sala 103, Guararema/SP</span></div>
+        </div>
+        <div class="chan">
+          <svg viewBox="0 0 48 48" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="17"/><path d="M24 14v10l7 5"/></svg>
+          <div><b>Atendimento</b><span>Presencial em Guararema/SP e pelo WhatsApp</span></div>
+        </div>
+      </div>
+      <form id="form-contato" class="reveal">
+        <h3>Envie a sua mensagem</h3>
+        <p class="fp">Preencha os campos abaixo. Ao enviar, a conversa abre no WhatsApp com tudo organizado.</p>
+        <div class="field">
+          <label for="f-nome">Nome</label>
+          <input id="f-nome" name="nome" type="text" required autocomplete="name" placeholder="O seu nome">
+        </div>
+        <div class="field">
+          <label for="f-tel">Telefone</label>
+          <input id="f-tel" name="telefone" type="tel" required autocomplete="tel" placeholder="(11) 90000-0000">
+        </div>
+        <div class="field">
+          <label for="f-assunto">Assunto</label>
+          <select id="f-assunto" name="assunto" required>
+            <option value="" selected disabled>Selecione o assunto</option>
+            <option>Aposentadorias</option>
+            <option>BPC/LOAS</option>
+            <option>Pensão por morte</option>
+            <option>Salário-maternidade</option>
+            <option>Planejamento previdenciário</option>
+            <option>Benefício por incapacidade</option>
+            <option>Outro</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-msg">Mensagem (opcional)</label>
+          <textarea id="f-msg" name="mensagem" placeholder="Conte, em poucas palavras, o que você precisa"></textarea>
+        </div>
+        <button class="btn" type="submit">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 11.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.889 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.892a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Enviar pelo WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <a class="brand" href="#inicio">
+        <span class="mono">AC</span>
+        <span><b>Amanda Cunha</b><span>Advocacia Previdenciária</span></span>
+      </a>
+      <span>Guararema/SP · WhatsApp <a href="https://wa.me/5511985814489" target="_blank" rel="noopener">(11) 98581-4489</a></span>
+    </div>
+    <p>© 2026 Amanda Cunha Advocacia Previdenciária. Conteúdo meramente informativo, sem promessa de resultados. Cada caso é analisado individualmente.</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5511985814489" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 11.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.889 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.892a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger'), nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){ nav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduced && 'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('vis'); io.unobserve(en.target); } });
+    },{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('vis'); });
+  }
+  document.getElementById('form-contato').addEventListener('submit',function(e){
+    e.preventDefault();
+    var nome=document.getElementById('f-nome').value.trim();
+    var tel=document.getElementById('f-tel').value.trim();
+    var assunto=document.getElementById('f-assunto').value;
+    var msg=document.getElementById('f-msg').value.trim();
+    var linhas=['Olá, Dra. Amanda. Meu nome é '+nome+'.','Telefone: '+tel,'Assunto: '+assunto];
+    if(msg){ linhas.push('Mensagem: '+msg); }
+    var url='https://wa.me/5511985814489?text='+encodeURIComponent(linhas.join('\n'));
+    window.open(url,'_blank');
+  });
+})();
+</script>
+</body>
+</html>
